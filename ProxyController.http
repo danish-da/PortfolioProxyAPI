@@ -1,0 +1,6 @@
+@ProxyController_HostAddress = http://localhost:5222
+
+GET {{ProxyController_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
